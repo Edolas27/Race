@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 30.12.2026, Version 1.7)
+# RACER – Plan (Stand 30.12.2026, Version 1.8)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -23,11 +23,12 @@ Handy ist bewusst nicht Teil des Plans.
 
 ## Phase 3 – Optik
 - [x] 17. Streckenkarten: echtes Bild aus dem Spiel, Verlauf klein in der Ecke, nach Cup sortiert (1.4)
-- [ ] 18. Stilmix verringern: code-erzeugte Teile ersetzen (Leitplanken, Reifenstapel, Rampen, Start-Tor, Fangzaun, Wolken, Boost-Felder, Planet); Klötzchen-Vulkan prüfen
-- [ ] 19. Boden: mehr als einfarbiges Gelände mit Rauschmuster
+- [x] 18a. Reifenstapel durch rot-weisse Absperr-Modelle ersetzt (1.8)
+- [ ] 18b. Bleibt code-erzeugt, weil es dem Streckenverlauf folgen muss: Strasse, Randsteine, Leitplanke, Rampen. Offen als Geschmacksfrage: Start-Tor, Wolken, Klötzchen-Vulkan
+- [x] 19. Boden im Low-Poly-Stil der Modelle: kantige Flächen, Farbflecken, kein Rauschmuster (1.8)
 - [x] 20. Werbetafeln (1.5): leere schwarze Tafeln entfernt, «KART» aus allen Schildern und Banden entfernt
 - [x] 21. Neon-City: Fenster der Häuser leuchten nachts warm (1.5)
-- [ ] 22. Bäume: saubere Farblösung statt Farbfilter
+- [x] 22. Bäume: Türkis wird beim Laden sauber nach Grün gedreht, Farbfilter entfernt (1.8)
 - [x] 23. Grafikstil: N64-Retro bleibt Standard (Edo, 30.12.: passt)
 - [x] 23b. Vulkan-Himmel im modernen Stil korrigiert (1.4)
 - [x] 24. Ergebnisbildschirm mit Podest der ersten drei samt ihren Autos (1.5)
@@ -35,7 +36,7 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 25. Garage: schärfere, grössere Vorschaubilder (1.5)
 - [x] 25b. Menüs neu gestaltet (1.6): Seitenleiste über die ganze Höhe statt Kasten, Hauptmenü als nummerierte Liste, Fahrer/Fahrzeug-Anzeige oben rechts, flachere Knöpfe
 - [x] 26a. Autos wirken lebendiger (1.7, Wunsch Edo): Federung, Nicken beim Gasgeben/Bremsen, Wanken in Kurven, Bremslichter, Scheinwerfer bei Nacht, Auspuffrauch, Räder zittern im Gelände und hängen in der Luft aus
-- [ ] 26b. Bremsspuren an die Radpositionen der neuen Autos anpassen (Verdacht); Boost-Feld verkleinern
+- [x] 26b. Bremsspuren und Funken sitzen an den echten Hinterrädern jedes Autos; Boost-Feld verkleinert (1.8)
 
 ## Phase 4 – Inhalt
 - [ ] 7. Fahrer sinnvoll machen oder streichen (aktuell nur Name, Farbe, Werte; doppelt zur Garage)
