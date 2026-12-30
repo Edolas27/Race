@@ -4119,7 +4119,7 @@ a=extmap-allow-mixed`)!==-1){let r=s.sdp.split(`
       <div class="panel wide">
         <h2>Strecke w\xE4hlen ${this.mode==="tt"?"\xB7 Zeitfahren 150 ccm":""}</h2>
         ${mo.map(n=>`<h3 class="cuphead">${n.name}</h3><div class="tracks">${n.tracks.map(s=>Hn.find(r=>r.id===s)).map(s=>{let r=Ys[s.theme],a=Vn("racer.ghost2."+s.id+"."+t,null),o=this.mode==="tt"&&Vn("racer.medals",{})[s.id]||0;return`<button class="card track" data-t="${s.id}" style="--a:${r.sky[0]};--b:${r.sky[2]}">
-            <div class="tpic" style="background-image:url(previews/${s.id}.jpg)"><canvas width="200" height="120" data-map="${s.id}"></canvas></div>
+            <div class="tpic" style="background-image:url(${(window.RACER_PREVIEWS||{})[s.id]||"previews/"+s.id+".jpg"})"><canvas width="200" height="120" data-map="${s.id}"></canvas></div>
             <div class="cn">${s.name}</div>
             <div class="cd">${this.mode==="tt"?a?"Rekord "+En(a.time):"Noch kein Rekord":s.closed===!1?"Von Start bis Ziel":s.laps+" Runden"}</div>
             <span class="tag">${s.closed===!1?"Etappe":"Rundkurs"}</span>
