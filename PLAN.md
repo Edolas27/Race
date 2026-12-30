@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 30.12.2026, Version 1.3)
+# RACER – Plan (Stand 30.12.2026, Version 1.4)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -12,21 +12,25 @@ Handy ist bewusst nicht Teil des Plans.
 - [ ] 5b. Online einmal über das echte Internet testen (Edo mit einem Freund)
 
 ## Phase 2 – Rennen
-- [ ] 6. Gummiband lockern (alle 8 Fahrer kamen innert 4 s ins Ziel: 104,6–108,7 s)
-- [ ] 8. Autos unterscheidbar machen (eigene Kollisionsgrösse, Schatten, Fahrverhalten)
-- [ ] 13. Startplatz im Einzelrennen nicht immer Platz 8
-- [ ] 14. «WINDSCHATTEN»-Schriftzug dezenter (erscheint schon am Start und fast dauernd)
-- [ ] 15. Drift-Assistent nach Edos Urteil abstimmen; Bandenkontakte in Neon-City und Orbit-Station
+- [x] 6. Gummiband gelockert (1.4): jeder KI-Fahrer hat ein eigenes Renntempo, Gummiband halbiert
+- [x] 8. Autos (1.4): eigene Kollisionsgrösse und Schatten je Auto, Gelände- und Gewichtswert wirken deutlich stärker
+- [ ] 8b. Eigener Motorklang und spürbar eigenes Fahrverhalten je Auto (nach Edos Probefahrt)
+- [x] 13. Startplatz im Einzelrennen zufällig zwischen Platz 3 und 8 (1.4)
+- [x] 14. «WINDSCHATTEN» nur noch kurz und klein beim Einsetzen, nicht am Start; Nitro-Leiste leuchtet stattdessen (1.4)
+- [x] 15a. Orbit-Station: etwas mehr Schwerkraft, deutlich weniger Bandenkontakte nach Sprüngen (1.4)
+- [ ] 15b. Drift-Assistent nach Edos Urteil abstimmen
 
 ## Phase 3 – Optik
-- [ ] 17. Streckenkarten: echtes Bild aus dem Spiel, Verlauf klein in der Ecke, nach Cup sortiert
+- [x] 17. Streckenkarten: echtes Bild aus dem Spiel, Verlauf klein in der Ecke, nach Cup sortiert (1.4)
 - [ ] 18. Stilmix verringern: code-erzeugte Teile ersetzen (Leitplanken, Reifenstapel, Rampen, Start-Tor, Fangzaun, Wolken, Boost-Felder, Planet); Klötzchen-Vulkan prüfen
 - [ ] 19. Boden: mehr als einfarbiges Gelände mit Rauschmuster
 - [ ] 20. Werbetafeln: leere schwarze Tafeln füllen, Fantasiewörter («ALPEN KART») ersetzen
 - [ ] 21. Neon-City: leuchtende Fenster zurück
 - [ ] 22. Bäume: saubere Farblösung statt Farbfilter
-- [ ] 23. Ein Grafikstil als Standard festlegen (N64 macht die Modelle matschig); Vulkan-Himmel im modernen Stil korrigieren
-- [ ] 24. Ergebnisbildschirm mit Siegerehrung; schwarze Teamfarbe sichtbar machen
+- [ ] 23. Ein Grafikstil als Standard festlegen (N64 macht die Modelle matschig) – Edo entscheidet
+- [x] 23b. Vulkan-Himmel im modernen Stil korrigiert (1.4)
+- [ ] 24. Ergebnisbildschirm mit Siegerehrung
+- [x] 24b. Schwarze Teamfarbe in Listen sichtbar (1.4)
 - [ ] 25. Garage: grössere, unterscheidbare Vorschaubilder
 - [ ] 26. Effekte an die neuen Autos anpassen (Flammen, Bremsspuren – Verdacht); Boost-Feld verkleinern
 
