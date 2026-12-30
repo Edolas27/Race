@@ -4,7 +4,8 @@ Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgep
 Handy ist bewusst nicht Teil des Plans.
 
 ## Phase 1 – Fundament
-- [ ] 1. Edo spielt 10 Minuten am PC und sagt, was am Fahrgefühl stört (Steuerung und Drift sind bisher nur per Skript abgestimmt)
+- [x] 1a. Probefahrt Edo, 30.12.: Steuerung «viel angenehmer» – so lassen
+- [ ] 1b. Edos Urteil zu Drift, Nitro und KI-Stärke steht noch aus
 - [ ] 2. Echte Leistungsmessung am PC (Wiese/Dschungel haben 650'000–710'000 Dreiecke)
 - [x] 3. GitHub-Seite: 404-Fehler klären (30.12.: https://edolas27.github.io/Race/ lädt das Spiel)
 - [ ] 4. PC-Ordner C:\Users\jonah\Documents\Racer auf den aktuellen Stand bringen (dort liegt noch 0.5)
