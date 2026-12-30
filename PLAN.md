@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 30.12.2026, Version 1.6)
+# RACER – Plan (Stand 30.12.2026, Version 1.7)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -34,7 +34,8 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 24b. Schwarze Teamfarbe in Listen sichtbar (1.4)
 - [x] 25. Garage: schärfere, grössere Vorschaubilder (1.5)
 - [x] 25b. Menüs neu gestaltet (1.6): Seitenleiste über die ganze Höhe statt Kasten, Hauptmenü als nummerierte Liste, Fahrer/Fahrzeug-Anzeige oben rechts, flachere Knöpfe
-- [ ] 26. Effekte an die neuen Autos anpassen (Flammen, Bremsspuren – Verdacht); Boost-Feld verkleinern
+- [x] 26a. Autos wirken lebendiger (1.7, Wunsch Edo): Federung, Nicken beim Gasgeben/Bremsen, Wanken in Kurven, Bremslichter, Scheinwerfer bei Nacht, Auspuffrauch, Räder zittern im Gelände und hängen in der Luft aus
+- [ ] 26b. Bremsspuren an die Radpositionen der neuen Autos anpassen (Verdacht); Boost-Feld verkleinern
 
 ## Phase 4 – Inhalt
 - [ ] 7. Fahrer sinnvoll machen oder streichen (aktuell nur Name, Farbe, Werte; doppelt zur Garage)
