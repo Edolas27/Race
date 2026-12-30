@@ -10,4 +10,4 @@ Kart-Rennspiel im Browser (Three.js), läuft auf PC und Handy.
 - Tastatur, Maus, Controller und Touch, Tasten frei belegbar
 
 ## Credits
-3D-Modelle: Kenney (www.kenney.nl), CC0.
+3D-Modelle: Kenney (www.kenney.nl, CC0), KayKit von Kay Lousberg (CC0), Vulkan von Proof of Play (MIT). Siehe LIZENZEN.txt.
