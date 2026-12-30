@@ -8,3 +8,6 @@ Kart-Rennspiel im Browser (Three.js), läuft auf PC und Handy.
 - 4 Strecken: 2 Rundkurse, 2 Etappen von Start bis Ziel, mit Schanzen
 - Garage mit Chassis, Rädern, Heckteilen und Farben
 - Tastatur, Maus, Controller und Touch, Tasten frei belegbar
+
+## Credits
+3D-Modelle: Kenney (www.kenney.nl), CC0.
