@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 31.12.2026, Version 1.9)
+# RACER – Plan (Stand 31.12.2026, Version 2.0)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -15,7 +15,7 @@ Handy ist bewusst nicht Teil des Plans.
 ## Phase 2 – Rennen
 - [x] 6. Gummiband gelockert (1.4): jeder KI-Fahrer hat ein eigenes Renntempo, Gummiband halbiert
 - [x] 8. Autos (1.4): eigene Kollisionsgrösse und Schatten je Auto, Gelände- und Gewichtswert wirken deutlich stärker
-- [ ] 8b. Eigener Motorklang je Auto (Fahrverhalten passt laut Edo)
+- [x] 8b. Eigener Motorklang je Auto, mit Gängen (2.0)
 - [x] 13. Startplatz im Einzelrennen zufällig zwischen Platz 3 und 8 (1.4)
 - [x] 14. «WINDSCHATTEN» nur noch kurz und klein beim Einsetzen, nicht am Start; Nitro-Leiste leuchtet stattdessen (1.4)
 - [x] 15a. Orbit-Station: etwas mehr Schwerkraft, deutlich weniger Bandenkontakte nach Sprüngen (1.4)
@@ -45,10 +45,10 @@ Handy ist bewusst nicht Teil des Plans.
 - [ ] 10. Renndauer angleichen (Etappen 60–75 s, Rundkurse rund 100 s)
 - [x] 11. Fortschritt (1.9): Sternen-Cup samt Strecken, 5 Autos und Slicks werden durch Cups und Medaillen freigeschaltet; Meldung nach dem Rennen; «Alles freischalten» in den Einstellungen
 - [x] 12. Medaillenzeiten an den KI-Zeiten geeicht (1.9): Gold = schnellste KI, Silber +6 %, Bronze +13 %
-- [ ] 16. Chaos-Modus: Raketen, Bomben, Kisten als Modelle
+- [x] 16. Chaos-Modus mit Modellen: Holzkiste, Rakete, rotes Fass als Bombe (2.0)
 
 ## Phase 5 – Aufräumen
-- [ ] 28. Modelldatei verkleinern (6,9 MB; 98 von 366 Modellen unbenutzt = 20 %), Ladebalken
-- [ ] 29. Ton: bessere Musik, Motorklang je Auto, eigene Effekte
-- [ ] 30. Toten Code entfernen (alte Landschafts-Bausteine, Emoji-Itemdaten, «Kart» in Texten und Dateinamen)
-- [ ] 31. LIESMICH neu schreiben (vier «NEU IN»-Blöcke, veraltete Stellen)
+- [x] 28. Modelldatei von 6,9 auf 5,5 MB verkleinert (nur noch benutzte Modelle), Ladeanzeige beim Start (2.0)
+- [ ] 29. Ton: bessere Musik und eigene Effekte (Motorklang je Auto ist erledigt)
+- [x] 30. Toten Code entfernt (2.0): alte Landschafts-Bausteine, unbenutzte Funktionen und Texturen, Emoji-Itemdaten, «Kart» in sichtbaren Texten. Die Datei heisst weiterhin kart.js
+- [x] 31. LIESMICH neu geschrieben (2.0)
