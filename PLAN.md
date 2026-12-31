@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 30.12.2026, Version 1.8)
+# RACER – Plan (Stand 31.12.2026, Version 1.9)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -39,11 +39,12 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 26b. Bremsspuren und Funken sitzen an den echten Hinterrädern jedes Autos; Boost-Feld verkleinert (1.8)
 
 ## Phase 4 – Inhalt
-- [ ] 7. Fahrer sinnvoll machen oder streichen (aktuell nur Name, Farbe, Werte; doppelt zur Garage)
-- [ ] 9. Strecken mit Eigenheiten: Abkürzungen, Hindernisse, Lava/Wasser mit Wirkung, unterschiedliche Breiten
+- [x] 7. Fahrerwahl im Einzelspiel gestrichen (1.9): man wählt Auto, Farbe und Namen; die Fahrer bleiben als Gegner. Splitscreen/Online: «Team wählen»
+- [x] 9a. Strecken-Eigenheiten (1.9): Matsch (Sonnental, Ruinen-Ring), Wasserlachen (Küstenkurs), Sandverwehungen (Canyon), Eis (Gletscher), Lava (Vulkan, frisst Nitro), Nitro-Ringe (Neon-City, Orbit u. a.); die KI weicht aus
+- [ ] 9b. Echte Abkürzungen und unterschiedliche Streckenbreiten (braucht Umbau der Streckenlogik)
 - [ ] 10. Renndauer angleichen (Etappen 60–75 s, Rundkurse rund 100 s)
-- [ ] 11. Fortschritt: Freischaltungen, Belohnung für Cups
-- [ ] 12. Medaillenzeiten kalibrieren (Gold wohl zu leicht)
+- [x] 11. Fortschritt (1.9): Sternen-Cup samt Strecken, 5 Autos und Slicks werden durch Cups und Medaillen freigeschaltet; Meldung nach dem Rennen; «Alles freischalten» in den Einstellungen
+- [x] 12. Medaillenzeiten an den KI-Zeiten geeicht (1.9): Gold = schnellste KI, Silber +6 %, Bronze +13 %
 - [ ] 16. Chaos-Modus: Raketen, Bomben, Kisten als Modelle
 
 ## Phase 5 – Aufräumen
