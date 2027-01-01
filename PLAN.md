@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 31.12.2026, Version 2.0)
+# RACER – Plan (Stand 01.01.2027, Version 2.1)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -41,7 +41,10 @@ Handy ist bewusst nicht Teil des Plans.
 ## Phase 4 – Inhalt
 - [x] 7. Fahrerwahl im Einzelspiel gestrichen (1.9): man wählt Auto, Farbe und Namen; die Fahrer bleiben als Gegner. Splitscreen/Online: «Team wählen»
 - [x] 9a. Strecken-Eigenheiten (1.9): Matsch (Sonnental, Ruinen-Ring), Wasserlachen (Küstenkurs), Sandverwehungen (Canyon), Eis (Gletscher), Lava (Vulkan, frisst Nitro), Nitro-Ringe (Neon-City, Orbit u. a.); die KI weicht aus
-- [ ] 9b. Echte Abkürzungen und unterschiedliche Streckenbreiten (braucht Umbau der Streckenlogik)
+- [x] 9b. Unterschiedliche Streckenbreiten (2.1): Engstellen und breite Abschnitte auf allen 12 Strecken, die KI passt ihre Linie an
+- [x] 9c. Höhenunterschiede (2.1, Wunsch Edo): Gelände mit Schluchten, Graten, Hängen, Tälern und Brücken; auf 9 Strecken eingebaut
+- [x] 9d. Gipfel-Cup mit 4 neuen Strecken (2.1): Adlergrat, Teufelsschlucht, Klippenküste, Kraterrand
+- [ ] 9e. Echte Abkürzungen (Abzweigungen) gibt es weiterhin nicht
 - [ ] 10. Renndauer angleichen (Etappen 60–75 s, Rundkurse rund 100 s)
 - [x] 11. Fortschritt (1.9): Sternen-Cup samt Strecken, 5 Autos und Slicks werden durch Cups und Medaillen freigeschaltet; Meldung nach dem Rennen; «Alles freischalten» in den Einstellungen
 - [x] 12. Medaillenzeiten an den KI-Zeiten geeicht (1.9): Gold = schnellste KI, Silber +6 %, Bronze +13 %

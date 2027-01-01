@@ -334,7 +334,9 @@ h2::before { width:10px; height:26px; background:var(--red); }
   .menu.left { padding:0; align-items:stretch; background:linear-gradient(90deg, rgba(8,9,12,.5) 0%, rgba(8,9,12,0) 75%); }
   .menu.left .panel { margin:0; min-height:100vh; max-height:100vh; width:min(520px, 44vw); max-width:none; min-width:0; display:flex; flex-direction:column; justify-content:center; padding:36px 40px 36px 54px; background:linear-gradient(90deg, #0d0f14 0%, rgba(13,15,20,.97) 70%, rgba(13,15,20,.90) 100%); box-shadow:none; border-right:1px solid var(--line); animation:pin .22s ease-out; }
   .menu.left .panel::before { left:0; top:0; bottom:0; right:auto; width:6px; height:auto; background:linear-gradient(180deg, var(--red) 0 82%, var(--yellow) 82% 100%); }
-  .menu.left .panel.wide { width:min(1040px, 66vw); }
+  .menu.left .panel.wide { width:min(1040px, 66vw); justify-content:flex-start; overflow-y:auto; padding-top:26px; padding-bottom:22px; }
+  .menu.left .panel.wide .tpic { aspect-ratio:2/1; }
+  .menu.left .panel.wide h2 { margin-bottom:12px; }
   .menu.left .panel.garage { width:min(640px, 50vw); }
   .menu.left .panel > .row { margin-top:26px; }
   .menu.left .panel.title { justify-content:center; }
