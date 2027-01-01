@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.3)
+# RACER – Plan (Stand 01.01.2027, Version 2.4)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -61,10 +61,11 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 33. Hauptmenü zeigte noch «2 Cups · 8 Strecken»; zählt jetzt selbst (2.3)
 - [x] 34. Abkürzungen sind auf der Karte im Rennen eingezeichnet (2.3)
 - [x] 35. Streckenbild Adlergrat zeigte fast nur Nebel; neu aufgenommen (2.3)
-- [ ] 36. Autos wirken auf der 15 m breiten Strasse klein (rund 3 m lang). Geschmacksfrage: Autos 15–20 % grösser oder so lassen
-- [ ] 37. Schwarze Felgen (Luxus-SUV) lassen sich nicht umfärben, weil Felge und Reifen dort gleich dunkel sind
-- [ ] 38. Grosse Offroad-Räder ragen bei flachen Autos (Supersportler, Prototyp) durch die Kotflügel
-- [ ] 39. Medaillenzeiten stammen aus je einem KI-Rennen; die schnellste KI schwankt von Lauf zu Lauf um 2–4 s. Sauberer wäre der Mittelwert aus mehreren Läufen
+- [x] 36. Grösse der Autos: passt laut Edo, bleibt so
+- [x] 37. Schwarze Felgen (Luxus-SUV) lassen sich jetzt umfärben (2.4)
+- [x] 38. Grosse Räder ragen nicht mehr durch die Kotflügel: flache Autos bekommen etwas kleinere Räder und werden dafür höhergelegt (2.4)
+- [x] 39. Medaillenzeiten: Mittelwert aus drei KI-Rennen je Strecke (2.4)
 - [ ] 40. Ladegrösse: die Stadt-Häuser (1,4 MB) und die Raumstation (0,8 MB) sind die grössten Brocken in models.js (4,5 MB). Würden sie erst beim Start der jeweiligen Strecke entpackt, ginge nichts an Dateigrösse, aber Startzeit gewonnen – nur nötig, falls das Laden stört
-- [ ] 41. Im Code steckt noch ein Prüfschalter (__scForce in ai.js), mit dem die Tests alle Gegner auf die Abkürzung schicken. Stört nicht, gehört aber nicht ins fertige Spiel
+- [x] 41. Prüfschalter aus dem Spiel entfernt; die Tests stellen die Wahrscheinlichkeit jetzt über eine Eigenschaft der KI-Klasse ein (2.4)
+- [ ] 42. Menü neu gestalten (Wunsch Edo: mehr retro, lebendiger; auch die Seitenleiste). Vier Beispiele gebaut und gezeigt (Hintergründe Boxengasse, Startaufstellung, Arcade-Sonnenuntergang, Spielhalle; Menü-Stile Arcade-Automat, 90er-Konsole, Neon). Im Spiel noch nicht eingeschaltet – wartet auf Edos Wahl. Das Podest steht schon jetzt mittig unter dem Auto
 
