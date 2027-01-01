@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.7)
+# RACER – Plan (Stand 01.01.2027, Version 2.8)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -61,7 +61,7 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 33. Hauptmenü zeigte noch «2 Cups · 8 Strecken»; zählt jetzt selbst (2.3)
 - [x] 34. Abkürzungen sind auf der Karte im Rennen eingezeichnet (2.3)
 - [x] 35. Streckenbild Adlergrat zeigte fast nur Nebel; neu aufgenommen (2.3)
-- [x] 36. Grösse der Autos: passt laut Edo, bleibt so
+- [x] 36. Grösse der Autos: zuerst belassen, in 2.8 zur Probe 15 % grösser (Wunsch Edo). KI-Rennen auf allen 12 Strecken samt Abkürzungen unverändert sauber; ob es sich gut fährt, entscheidet Edo
 - [x] 37. Schwarze Felgen (Luxus-SUV) lassen sich jetzt umfärben (2.4)
 - [x] 38. Grosse Räder ragen nicht mehr durch die Kotflügel: flache Autos bekommen etwas kleinere Räder und werden dafür höhergelegt (2.4)
 - [x] 39. Medaillenzeiten: Mittelwert aus drei KI-Rennen je Strecke (2.4)
