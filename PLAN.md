@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.1)
+# RACER – Plan (Stand 01.01.2027, Version 2.2)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -44,14 +44,14 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 9b. Unterschiedliche Streckenbreiten (2.1): Engstellen und breite Abschnitte auf allen 12 Strecken, die KI passt ihre Linie an
 - [x] 9c. Höhenunterschiede (2.1, Wunsch Edo): Gelände mit Schluchten, Graten, Hängen, Tälern und Brücken; auf 9 Strecken eingebaut
 - [x] 9d. Gipfel-Cup mit 4 neuen Strecken (2.1): Adlergrat, Teufelsschlucht, Klippenküste, Kraterrand
-- [ ] 9e. Echte Abkürzungen (Abzweigungen) gibt es weiterhin nicht
-- [ ] 10. Renndauer angleichen (Etappen 60–75 s, Rundkurse rund 100 s)
+- [x] 9e. Abkürzungen (2.2, Wunsch Edo): jede der 12 Strecken hat einen Schotterweg, der durch eine Lücke in der Bande abzweigt und weiter vorne wieder einmündet (gelbes Pfeilschild davor). Der Weg ist schmal und kostet etwas Tempo, Geländewagen und Pickup verlieren dort am wenigsten. Die Gegner nehmen ihn etwa jedes zweite Mal. Gemessen: bringt pro Durchfahrt rund 1–2 s
+- [x] 10. Renndauer (2.2): Canyon-Etappe (+210 m) und Teufelsschlucht (+495 m) verlängert, alle Etappen dauern jetzt 62–70 s. Rundkurse 95–110 s; Adlergrat, Klippenküste und Kraterrand bleiben mit 110–130 s bewusst länger (Gipfel-Cup). Alte Geister dieser zwei Strecken werden nicht mehr geladen
 - [x] 11. Fortschritt (1.9): Sternen-Cup samt Strecken, 5 Autos und Slicks werden durch Cups und Medaillen freigeschaltet; Meldung nach dem Rennen; «Alles freischalten» in den Einstellungen
-- [x] 12. Medaillenzeiten an den KI-Zeiten geeicht (1.9): Gold = schnellste KI, Silber +6 %, Bronze +13 %
+- [x] 12. Medaillenzeiten an den KI-Zeiten geeicht (1.9, in 2.2 mit Abkürzungen neu gemessen): Gold = schnellste KI, Silber +6 %, Bronze +13 %. Ob das für einen Menschen fair ist, kann nur Edo beurteilen
 - [x] 16. Chaos-Modus mit Modellen: Holzkiste, Rakete, rotes Fass als Bombe (2.0)
 
 ## Phase 5 – Aufräumen
 - [x] 28. Modelldatei von 6,9 auf 5,5 MB verkleinert (nur noch benutzte Modelle), Ladeanzeige beim Start (2.0)
-- [ ] 29. Ton: bessere Musik und eigene Effekte (Motorklang je Auto ist erledigt)
+- [ ] 29. Ton: bessere Musik und eigene Effekte (Motorklang je Auto ist erledigt). Offen gelassen: Claude kann nicht hören, was es baut – hier braucht es Edos Ohr oder fertige Stücke von ihm
 - [x] 30. Toten Code entfernt (2.0): alte Landschafts-Bausteine, unbenutzte Funktionen und Texturen, Emoji-Itemdaten, «Kart» in sichtbaren Texten. Die Datei heisst weiterhin kart.js
 - [x] 31. LIESMICH neu geschrieben (2.0)
