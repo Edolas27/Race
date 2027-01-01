@@ -2,6 +2,7 @@ RACER – Lizenzen der verwendeten 3D-Modelle
 
 Kenney (www.kenney.nl) – CC0 1.0 (gemeinfrei)
 KayKit, Kay Lousberg (www.kaylousberg.com) – CC0 1.0 (gemeinfrei)
+Autos: «Rally Cars Low Poly 3D Models» von Kayque Rotondo (github.com/kayquer/rally-cars-low-poly-3d-models) – CC0 1.0 (gemeinfrei)
 Vulkan-Modell: Proof of Play, Pirate Nation – MIT-Lizenz (Text unten)
 
 SPDX-License-Identifier: MIT

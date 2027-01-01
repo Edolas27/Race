@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.2)
+# RACER – Plan (Stand 01.01.2027, Version 2.3)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -55,3 +55,16 @@ Handy ist bewusst nicht Teil des Plans.
 - [ ] 29. Ton: bessere Musik und eigene Effekte (Motorklang je Auto ist erledigt). Offen gelassen: Claude kann nicht hören, was es baut – hier braucht es Edos Ohr oder fertige Stücke von ihm
 - [x] 30. Toten Code entfernt (2.0): alte Landschafts-Bausteine, unbenutzte Funktionen und Texturen, Emoji-Itemdaten, «Kart» in sichtbaren Texten. Die Datei heisst weiterhin kart.js
 - [x] 31. LIESMICH neu geschrieben (2.0)
+
+## Phase 6 – Nach 2.2 (Durchsicht vom 01.01.2027)
+- [x] 32. Neue Autos (2.3, Wunsch Edo: die alten waren zu schlicht): acht Rallye-Wagen von Kayque Rotondo (CC0) mit Lackierung, Startnummer, Lampen und eigenen Felgen. Lack lässt sich weiter umfärben, neu gibt es «Werkslackierung». Das Kenney Car Kit ist entfernt
+- [x] 33. Hauptmenü zeigte noch «2 Cups · 8 Strecken»; zählt jetzt selbst (2.3)
+- [x] 34. Abkürzungen sind auf der Karte im Rennen eingezeichnet (2.3)
+- [x] 35. Streckenbild Adlergrat zeigte fast nur Nebel; neu aufgenommen (2.3)
+- [ ] 36. Autos wirken auf der 15 m breiten Strasse klein (rund 3 m lang). Geschmacksfrage: Autos 15–20 % grösser oder so lassen
+- [ ] 37. Schwarze Felgen (Luxus-SUV) lassen sich nicht umfärben, weil Felge und Reifen dort gleich dunkel sind
+- [ ] 38. Grosse Offroad-Räder ragen bei flachen Autos (Supersportler, Prototyp) durch die Kotflügel
+- [ ] 39. Medaillenzeiten stammen aus je einem KI-Rennen; die schnellste KI schwankt von Lauf zu Lauf um 2–4 s. Sauberer wäre der Mittelwert aus mehreren Läufen
+- [ ] 40. Ladegrösse: die Stadt-Häuser (1,4 MB) und die Raumstation (0,8 MB) sind die grössten Brocken in models.js (4,5 MB). Würden sie erst beim Start der jeweiligen Strecke entpackt, ginge nichts an Dateigrösse, aber Startzeit gewonnen – nur nötig, falls das Laden stört
+- [ ] 41. Im Code steckt noch ein Prüfschalter (__scForce in ai.js), mit dem die Tests alle Gegner auf die Abkürzung schicken. Stört nicht, gehört aber nicht ins fertige Spiel
+

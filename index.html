@@ -143,6 +143,7 @@ em.up, u.up { color:#6ee06a; } em.down, u.down { color:#ff6a72; }
 .paints { display:flex; flex-wrap:wrap; gap:6px; }
 .paint { width:32px; height:32px; padding:0; border:0; cursor:pointer; background:var(--c); box-shadow:inset 0 0 0 2px rgba(0,0,0,.35); outline:none; }
 .paint.auto { background:linear-gradient(135deg, var(--c) 50%, var(--c2) 50%); }
+.paint.orig { background:linear-gradient(135deg, #f2f2f2 0 34%, #e23b2e 34% 66%, #2f6bff 66%); }
 .paint.sel, .paint:focus { box-shadow:inset 0 0 0 3px var(--yellow), 0 0 0 2px #000; }
 .gstats { display:grid; grid-template-columns:auto 1fr; gap:6px 14px; align-items:center; margin-top:14px; background:#0f1116; padding:12px 44px 12px 16px; }
 .gstats label { font-weight:700; font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
@@ -377,6 +378,7 @@ h2::before { width:10px; height:26px; background:var(--red); }
 <button id="fsBtn" class="btn ghost" title="Vollbild"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M3 3h7v2.5H5.5V10H3zm11 0h7v7h-2.5V5.5H14zM3 14h2.5v4.5H10V21H3zm15.5 0H21v7h-7v-2.5h4.5z"/></svg></button>
 <script src="sounds.js"></script>
 <script src="models.js"></script>
+<script src="cars.js"></script>
 <script src="game.js"></script>
 </body>
 </html>
