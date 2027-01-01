@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 3.0)
+# RACER – Plan (Stand 01.01.2027, Version 3.1)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -80,3 +80,6 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 52. Schubflamme neu (2.9, Wunsch Edo): zwei Strahlen mit hellem Kern statt einer orangen Wolke, blau bei Nitro, orange bei Boost-Feld und Drift-Turbo, gelb beim Stern; dazu Funken und etwas Rauch
 - [x] 53. Reifenspuren durchgehend (2.9, Wunsch Edo): jedes Stück schliesst genau an das vorherige an, kurze Aussetzer werden überbrückt, Spuren auch beim scharfen Bremsen, und sie bleiben länger liegen
 - [x] 54. Drift nach aussen lenkbar (3.0, Wunsch Edo): Gegenlenken zieht den Bogen deutlich weiter, bis fast geradeaus, und spricht schneller an. Gemessen bei 150 ccm: Bogenradius ohne Lenken rund 40 m, voll nach innen 24 m, voll nach aussen vorher 47 m, jetzt rund 70 m und bei längerem Halten noch weiter. Neutral und nach innen bleiben wie gehabt
+- [x] 55. Gas und Bremse am Controller dosierbar (3.1): Trigger-Weg bestimmt Schub und Bremskraft; Tastatur unverändert
+- [x] 56. Zweiter Fahrstil «Rallye» zum Umschalten in den Einstellungen (3.1, Wunsch Edo: Verhalten wie Dirt 3). Kein Drift auf Knopfdruck: die Drift-Taste ist die Handbremse, das Heck kommt durch Handbremse, Lastwechsel oder Gas, gehalten wird mit Gas und Gegenlenken, Gas weg fängt ein. Das Auto lenkt träger ein und schiebt bei zu viel Tempo über die Vorderräder; Schotter, Gelände und Eis haben weniger Haftung. Rutschen lädt Nitro. «Arcade» bleibt Standard und unverändert; die Gegner fahren immer Arcade
+- [ ] 57. Rallye-Fahrstil abstimmen, sobald Edo ihn gefahren ist (erste Fassung, nur mit einem Test-Fahrer geprüft). Offen auch: eigene Bestzeiten und Medaillen je Fahrstil, Drift-Turbo-Ersatz
