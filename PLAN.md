@@ -78,3 +78,4 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 50. Podest-Bilder im Ergebnis und Garagen-Kacheln vor Asphalt und Randstein statt grauem Kasten (2.7)
 - [ ] 51. Schmales Fenster (unter 820 px): Menü liegt über dem Auto. Gehört zur Handy-Ansicht, die bewusst nicht im Plan ist – offen gelassen
 - [x] 52. Schubflamme neu (2.9, Wunsch Edo): zwei Strahlen mit hellem Kern statt einer orangen Wolke, blau bei Nitro, orange bei Boost-Feld und Drift-Turbo, gelb beim Stern; dazu Funken und etwas Rauch
+- [x] 53. Reifenspuren durchgehend (2.9, Wunsch Edo): jedes Stück schliesst genau an das vorherige an, kurze Aussetzer werden überbrückt, Spuren auch beim scharfen Bremsen, und sie bleiben länger liegen
