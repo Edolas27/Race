@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.8)
+# RACER – Plan (Stand 01.01.2027, Version 2.9)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -77,3 +77,4 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 49. Jeder Gegner fährt sein eigenes Auto: Moretti Hot Hatch, Tanaka Prototyp, Novak Pickup, Silva Supersportler, Dubois Rallye-Limousine, Lindqvist Luxus-SUV, Okafor Geländewagen (2.7)
 - [x] 50. Podest-Bilder im Ergebnis und Garagen-Kacheln vor Asphalt und Randstein statt grauem Kasten (2.7)
 - [ ] 51. Schmales Fenster (unter 820 px): Menü liegt über dem Auto. Gehört zur Handy-Ansicht, die bewusst nicht im Plan ist – offen gelassen
+- [x] 52. Schubflamme neu (2.9, Wunsch Edo): zwei Strahlen mit hellem Kern statt einer orangen Wolke, blau bei Nitro, orange bei Boost-Feld und Drift-Turbo, gelb beim Stern; dazu Funken und etwas Rauch
