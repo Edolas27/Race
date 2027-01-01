@@ -396,6 +396,42 @@ body.skin-arcade .ver { font-family:var(--pix); font-size:8px; color:#fff; }
   body.skin-arcade .menu.left .panel::before { width:28px; background:repeating-conic-gradient(#fff 0 25%, #0a0b24 0 50%) 0 0/28px 28px; animation:march 1.6s linear infinite; }
 }
 
+
+/* --- 2.7: Hubraum-Knöpfe, Streckenkarten, Anzeige im Rennen im Arcade-Stil --- */
+.ccbtn { padding:16px 20px; gap:18px; text-align:left; }
+.ccbtn b { display:block; font-family:var(--head); font-weight:400; font-size:24px; }
+.ccbtn em { display:block; font-style:normal; font-family:var(--font); font-weight:600; font-size:13px; text-transform:none; letter-spacing:0; opacity:.85; margin-top:3px; }
+.ccbtn .chev { display:flex; gap:3px; width:54px; flex:none; }
+.ccbtn .chev i { width:14px; height:26px; background:currentColor; clip-path:polygon(0 0, 45% 0, 100% 50%, 45% 100%, 0 100%, 55% 50%); }
+.track .tag.sc { margin-left:4px; background:var(--yellow); color:#141640; }
+body.skin-arcade .slot { background:#20246a; border-top:0; box-shadow:5px 5px 0 #0a0b24; min-height:190px; position:relative; }
+body.skin-arcade .slot:not(.joined) .sc { font-family:var(--pix); font-size:8px; line-height:1.8; color:#fff; animation:blink 1s steps(1) infinite; }
+body.skin-arcade .slot:not(.joined)::before { content:'+'; font-family:var(--head); font-size:64px; line-height:1; color:#3a40a8; }
+body.skin-arcade .slot .sn { color:var(--yellow); }
+body.skin-arcade .h-pos { color:var(--yellow); -webkit-text-stroke:calc(3px*var(--s)) #0a0b24; paint-order:stroke fill; text-shadow:calc(4px*var(--s)) calc(4px*var(--s)) 0 #ff2d3a, calc(8px*var(--s)) calc(8px*var(--s)) 0 #0a0b24; transform:rotate(-4deg); transform-origin:left bottom; font-size:calc(112px*var(--s)); }
+body.skin-arcade .h-pos.r1 { color:#ffd21a; } body.skin-arcade .h-pos.r2 { color:#f2f3f5; } body.skin-arcade .h-pos.r3 { color:#ff9a4a; } body.skin-arcade .h-pos.r4 { color:#fff; }
+body.skin-arcade .h-lap, body.skin-arcade .h-time { background:#141640; padding:calc(5px*var(--s)) calc(16px*var(--s)) calc(5px*var(--s)) calc(12px*var(--s)); box-shadow:calc(4px*var(--s)) calc(4px*var(--s)) 0 #0a0b24; transform:skewX(-8deg); text-shadow:none; font-style:normal; }
+body.skin-arcade .h-lap { background:var(--yellow); color:#141640; top:calc(14px*var(--s)); }
+body.skin-arcade .h-time { top:calc(54px*var(--s)); font-family:var(--pix); font-size:calc(13px*var(--s)); padding-top:calc(9px*var(--s)); padding-bottom:calc(8px*var(--s)); }
+body.skin-arcade .h-sub { top:calc(94px*var(--s)); font-family:var(--pix); font-size:calc(9px*var(--s)); }
+body.skin-arcade .h-board { top:calc(122px*var(--s)); gap:3px; }
+body.skin-arcade .h-board div { background:#141640; box-shadow:3px 3px 0 #0a0b24; height:23px; width:158px; font-family:var(--head); font-weight:400; font-size:13px; }
+body.skin-arcade .h-board div.me { background:var(--yellow); color:#141640; }
+body.skin-arcade .h-board b { background:#2a2f86; color:#fff; font-family:var(--pix); font-size:9px; }
+body.skin-arcade .h-board div.me b { background:#ff2d3a; }
+body.skin-arcade .h-nitro em { font-family:var(--pix); font-size:calc(9px*var(--s)); color:var(--yellow); }
+body.skin-arcade .h-nitro b { height:calc(16px*var(--s)); background:#141640; box-shadow:inset 0 0 0 calc(2px*var(--s)) #0a0b24, calc(3px*var(--s)) calc(3px*var(--s)) 0 #0a0b24; }
+body.skin-arcade .h-nitro b i { background:#2f8bff; }
+body.skin-arcade .h-nitro b.full i { background:var(--yellow); box-shadow:none; }
+body.skin-arcade .h-nitro.on b i { background:#ff2d3a; }
+body.skin-arcade .h-speed { font-size:calc(26px*var(--s)); color:#fff; -webkit-text-stroke:calc(1.5px*var(--s)) #0a0b24; paint-order:stroke fill; text-shadow:calc(3px*var(--s)) calc(3px*var(--s)) 0 #0a0b24; }
+body.skin-arcade .h-spdbar { height:calc(12px*var(--s)); background:#141640; box-shadow:inset 0 0 0 calc(2px*var(--s)) #0a0b24; }
+body.skin-arcade .h-spdbar i { background:linear-gradient(90deg, #3dbb3a 0 55%, #ffd21a 55% 82%, #ff2d3a 82%); background-size:calc(170px*var(--s)) 100%; }
+body.skin-arcade .h-msg { color:var(--yellow); -webkit-text-stroke:calc(3px*var(--s)) #0a0b24; paint-order:stroke fill; text-shadow:calc(5px*var(--s)) calc(5px*var(--s)) 0 #ff2d3a, calc(10px*var(--s)) calc(10px*var(--s)) 0 #0a0b24; }
+body.skin-arcade .h-msg.go { color:#6ee06a; }
+body.skin-arcade .h-draft { font-family:var(--pix); font-size:calc(9px*var(--s)); color:#fff; }
+body.skin-arcade .h-wrong { color:#ff2d3a; -webkit-text-stroke:2px #0a0b24; paint-order:stroke fill; }
+body.skin-arcade .h-item { background:#141640; box-shadow:inset 0 0 0 calc(3px*var(--s)) #0a0b24, calc(4px*var(--s)) calc(4px*var(--s)) 0 #0a0b24; }
 </style>
 </head>
 <body>
