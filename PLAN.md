@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 3.2)
+# RACER – Plan (Stand 01.01.2027, Version 3.3)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -84,3 +84,4 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 56. Zweiter Fahrstil «Rallye» zum Umschalten in den Einstellungen (3.1, Wunsch Edo: Verhalten wie Dirt 3). Kein Drift auf Knopfdruck: die Drift-Taste ist die Handbremse, das Heck kommt durch Handbremse, Lastwechsel oder Gas, gehalten wird mit Gas und Gegenlenken, Gas weg fängt ein. Das Auto lenkt träger ein und schiebt bei zu viel Tempo über die Vorderräder; Schotter, Gelände und Eis haben weniger Haftung. Rutschen lädt Nitro. «Arcade» bleibt Standard und unverändert; die Gegner fahren immer Arcade
 - [ ] 57. Rallye-Fahrstil abstimmen, sobald Edo ihn gefahren ist (erste Fassung, nur mit einem Test-Fahrer geprüft). Offen auch: eigene Bestzeiten und Medaillen je Fahrstil, Drift-Turbo-Ersatz
 - [x] 58. Grössere Driftwinkel (3.2, Wunsch Edo: mehr als 40 Grad in engen Kurven). Arcade: das Auto steht im Drift sichtbar quer, je enger die Kurve und je stärker nach innen gelenkt, desto mehr (gemessen 44 Grad auf der Geraden, in engen Kurven gut 55); die Fahrlinie bleibt gleich. Rallye: Handbremse und Gas stellen das Auto bis rund 75 Grad quer (vorher 40), Gegenlenken und Gas weg fangen es weiter ein
+- [x] 59. Reifenspuren kommen genau von den Rädern (3.3, Wunsch Edo): Ansatz unter den sichtbaren Radstellen, auch wenn das Auto im Drift quer steht (gemessen 1–2 cm Abweichung); bei starkem Querstehen zeichnen auch die Vorderräder. Funken, Staub und Schubflamme sitzen ebenfalls am sichtbaren Heck
