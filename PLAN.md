@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.9)
+# RACER – Plan (Stand 01.01.2027, Version 3.0)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -79,3 +79,4 @@ Handy ist bewusst nicht Teil des Plans.
 - [ ] 51. Schmales Fenster (unter 820 px): Menü liegt über dem Auto. Gehört zur Handy-Ansicht, die bewusst nicht im Plan ist – offen gelassen
 - [x] 52. Schubflamme neu (2.9, Wunsch Edo): zwei Strahlen mit hellem Kern statt einer orangen Wolke, blau bei Nitro, orange bei Boost-Feld und Drift-Turbo, gelb beim Stern; dazu Funken und etwas Rauch
 - [x] 53. Reifenspuren durchgehend (2.9, Wunsch Edo): jedes Stück schliesst genau an das vorherige an, kurze Aussetzer werden überbrückt, Spuren auch beim scharfen Bremsen, und sie bleiben länger liegen
+- [x] 54. Drift nach aussen lenkbar (3.0, Wunsch Edo): Gegenlenken zieht den Bogen deutlich weiter, bis fast geradeaus, und spricht schneller an. Gemessen bei 150 ccm: Bogenradius ohne Lenken rund 40 m, voll nach innen 24 m, voll nach aussen vorher 47 m, jetzt rund 70 m und bei längerem Halten noch weiter. Neutral und nach innen bleiben wie gehabt
