@@ -1,4 +1,4 @@
-# RACER – Plan (Stand 01.01.2027, Version 2.4)
+# RACER – Plan (Stand 01.01.2027, Version 2.5)
 
 Schwachstellen aus der Durchsicht vom 30.12.2026. «gemessen/gesehen» = nachgeprüft, «Verdacht» = ungeprüft.
 Handy ist bewusst nicht Teil des Plans.
@@ -67,5 +67,5 @@ Handy ist bewusst nicht Teil des Plans.
 - [x] 39. Medaillenzeiten: Mittelwert aus drei KI-Rennen je Strecke (2.4)
 - [ ] 40. Ladegrösse: die Stadt-Häuser (1,4 MB) und die Raumstation (0,8 MB) sind die grössten Brocken in models.js (4,5 MB). Würden sie erst beim Start der jeweiligen Strecke entpackt, ginge nichts an Dateigrösse, aber Startzeit gewonnen – nur nötig, falls das Laden stört
 - [x] 41. Prüfschalter aus dem Spiel entfernt; die Tests stellen die Wahrscheinlichkeit jetzt über eine Eigenschaft der KI-Klasse ein (2.4)
-- [ ] 42. Menü neu gestalten (Wunsch Edo: mehr retro, lebendiger; auch die Seitenleiste). Vier Beispiele gebaut und gezeigt (Hintergründe Boxengasse, Startaufstellung, Arcade-Sonnenuntergang, Spielhalle; Menü-Stile Arcade-Automat, 90er-Konsole, Neon). Im Spiel noch nicht eingeschaltet – wartet auf Edos Wahl. Das Podest steht schon jetzt mittig unter dem Auto
+- [x] 42. Menü neu (2.5, Wahl Edo: Vorschlag A): Hintergrund «Boxengasse am Renntag» mit Tribünen, wehenden Fahnen, ziehenden Wolken und vorbeifahrenden Autos; Seitenleiste im Stil «Arcade-Automat» (gelbes Logo, schräge Balken, blinkender Pfeil, Pixelschrift). Gilt für alle Menüs samt Pause und Ergebnis. Die Vorschläge B–D sind nicht im Spiel, liegen aber im GitHub-Verlauf (Stand 2.4)
 

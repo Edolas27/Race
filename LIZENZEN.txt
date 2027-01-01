@@ -4,6 +4,7 @@ Kenney (www.kenney.nl) – CC0 1.0 (gemeinfrei)
 KayKit, Kay Lousberg (www.kaylousberg.com) – CC0 1.0 (gemeinfrei)
 Autos: «Rally Cars Low Poly 3D Models» von Kayque Rotondo (github.com/kayquer/rally-cars-low-poly-3d-models) – CC0 1.0 (gemeinfrei)
 Vulkan-Modell: Proof of Play, Pirate Nation – MIT-Lizenz (Text unten)
+Schrift «Press Start 2P»: The Press Start 2P Project Authors (cody@zone38.net) – SIL Open Font License 1.1 (scripts.sil.org/OFL)
 
 SPDX-License-Identifier: MIT
 Source: https://github.com/proofofplay/piratenation-game
